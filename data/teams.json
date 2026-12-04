@@ -1,0 +1,12 @@
+[
+  {"code":"CSK","name":"Chennai Super Kings","short":"Chennai","color":"#f6c343","accent":"#fff0a6","purse":2805},
+  {"code":"DC","name":"Delhi Capitals","short":"Delhi","color":"#4d91ff","accent":"#a9d1ff","purse":3950},
+  {"code":"GT","name":"Gujarat Titans","short":"Gujarat","color":"#9aa5b1","accent":"#d9e0e7","purse":875},
+  {"code":"KKR","name":"Kolkata Knight Riders","short":"Kolkata","color":"#a88af5","accent":"#d8caff","purse":4165},
+  {"code":"LSG","name":"Lucknow Super Giants","short":"Lucknow","color":"#36b9d4","accent":"#a6edf7","purse":4745},
+  {"code":"MI","name":"Mumbai Indians","short":"Mumbai","color":"#3b8df8","accent":"#a8d1ff","purse":3260},
+  {"code":"PBKS","name":"Punjab Kings","short":"Punjab","color":"#e34b59","accent":"#ffb0b6","purse":2560},
+  {"code":"RR","name":"Rajasthan Royals","short":"Rajasthan","color":"#e979b2","accent":"#ffc4e1","purse":2705},
+  {"code":"RCB","name":"Royal Challengers Bengaluru","short":"Bengaluru","color":"#ee5157","accent":"#ffb4b7","purse":1415},
+  {"code":"SRH","name":"Sunrisers Hyderabad","short":"Hyderabad","color":"#f18a3c","accent":"#ffd0a3","purse":4015}
+]

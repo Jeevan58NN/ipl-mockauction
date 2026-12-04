@@ -1,0 +1,1007 @@
+{
+  "CSK": {
+    "players": [
+      {
+        "name": "Akeal Hosein",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Anshul Kamboj",
+        "salary": 340,
+        "overseas": false
+      },
+      {
+        "name": "Ayush Mhatre",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Dewald Brevis",
+        "salary": 220,
+        "overseas": true
+      },
+      {
+        "name": "Gurjapneet Singh",
+        "salary": 220,
+        "overseas": false
+      },
+      {
+        "name": "Jack Edwards (T)",
+        "salary": 300,
+        "overseas": true
+      },
+      {
+        "name": "Jamie Overton",
+        "salary": 150,
+        "overseas": true
+      },
+      {
+        "name": "Kartik Sharma",
+        "salary": 1420,
+        "overseas": false
+      },
+      {
+        "name": "Liam Livingstone (T)",
+        "salary": 600,
+        "overseas": true
+      },
+      {
+        "name": "Mukesh Choudhary",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Noor Ahmad",
+        "salary": 1000,
+        "overseas": true
+      },
+      {
+        "name": "Rahul Chahar",
+        "salary": 520,
+        "overseas": false
+      },
+      {
+        "name": "Ramakrishna Ghosh",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Ruturaj Gaikwad",
+        "salary": 1800,
+        "overseas": false
+      },
+      {
+        "name": "Sanju Samson",
+        "salary": 1800,
+        "overseas": false
+      },
+      {
+        "name": "Sarfaraz Khan",
+        "salary": 75,
+        "overseas": false
+      },
+      {
+        "name": "Shivam Dube",
+        "salary": 1200,
+        "overseas": false
+      },
+      {
+        "name": "Shreyas Gopal",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Urvil Patel",
+        "salary": 30,
+        "overseas": false
+      }
+    ],
+    "purse": 2805,
+    "totalSpent": 9995,
+    "retentionDeduction": 200,
+    "playerCount": 19,
+    "overseasCount": 6
+  },
+  "DC": {
+    "players": [
+      {
+        "name": "Ashutosh Sharma",
+        "salary": 380,
+        "overseas": false
+      },
+      {
+        "name": "Auqib Dar",
+        "salary": 840,
+        "overseas": false
+      },
+      {
+        "name": "Axar Patel",
+        "salary": 1650,
+        "overseas": false
+      },
+      {
+        "name": "David Miller",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "KL Rahul",
+        "salary": 1400,
+        "overseas": false
+      },
+      {
+        "name": "Kyle Jamieson",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Lungisani Ngidi",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Madhav Tiwari",
+        "salary": 40,
+        "overseas": false
+      },
+      {
+        "name": "Mukesh Kumar",
+        "salary": 800,
+        "overseas": false
+      },
+      {
+        "name": "Prithvi Shaw",
+        "salary": 75,
+        "overseas": false
+      },
+      {
+        "name": "Rishabh Pant (T)",
+        "salary": 1500,
+        "overseas": false
+      },
+      {
+        "name": "Sameer Rizvi",
+        "salary": 95,
+        "overseas": false
+      },
+      {
+        "name": "Tripurana Vijay",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Tristan Stubbs",
+        "salary": 1000,
+        "overseas": true
+      },
+      {
+        "name": "Vipraj Nigam",
+        "salary": 50,
+        "overseas": false
+      },
+      {
+        "name": "Zeeshan Ansari (T)",
+        "salary": 40,
+        "overseas": false
+      }
+    ],
+    "purse": 3950,
+    "totalSpent": 8500,
+    "retentionDeduction": 550,
+    "playerCount": 16,
+    "overseasCount": 4
+  },
+  "GT": {
+    "players": [
+      {
+        "name": "Anuj Rawat",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Ashok Sharma",
+        "salary": 90,
+        "overseas": false
+      },
+      {
+        "name": "Glenn Phillips",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Gurnoor Singh Brar",
+        "salary": 130,
+        "overseas": false
+      },
+      {
+        "name": "Harshal Patel (T)",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Jason Holder",
+        "salary": 700,
+        "overseas": true
+      },
+      {
+        "name": "Jayant Yadav",
+        "salary": 75,
+        "overseas": false
+      },
+      {
+        "name": "Jos Buttler",
+        "salary": 1575,
+        "overseas": true
+      },
+      {
+        "name": "Kagiso Rabada",
+        "salary": 1075,
+        "overseas": true
+      },
+      {
+        "name": "Kumar Kushagra",
+        "salary": 65,
+        "overseas": false
+      },
+      {
+        "name": "Manav Suthar",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Mohammad Siraj",
+        "salary": 1225,
+        "overseas": false
+      },
+      {
+        "name": "Mohd. Arshad Khan",
+        "salary": 130,
+        "overseas": false
+      },
+      {
+        "name": "Nishant Sindhu",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Prasidh Krishna",
+        "salary": 950,
+        "overseas": false
+      },
+      {
+        "name": "R. Sai Kishore",
+        "salary": 200,
+        "overseas": false
+      },
+      {
+        "name": "Rahul Tewatia",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Rashid Khan",
+        "salary": 1800,
+        "overseas": true
+      },
+      {
+        "name": "Sai Sudharsan",
+        "salary": 850,
+        "overseas": false
+      },
+      {
+        "name": "Shubman Gill",
+        "salary": 1650,
+        "overseas": false
+      },
+      {
+        "name": "Tom Banton",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Washington Sundar",
+        "salary": 320,
+        "overseas": false
+      }
+    ],
+    "purse": 875,
+    "totalSpent": 12125,
+    "retentionDeduction": 0,
+    "playerCount": 22,
+    "overseasCount": 6
+  },
+  "KKR": {
+    "players": [
+      {
+        "name": "Angkrish Raghuvanshi",
+        "salary": 300,
+        "overseas": false
+      },
+      {
+        "name": "Anukul Roy",
+        "salary": 40,
+        "overseas": false
+      },
+      {
+        "name": "Cameron Green",
+        "salary": 2520,
+        "overseas": true
+      },
+      {
+        "name": "Finn Allen",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Harshit Rana",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Kartik Tyagi",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Manish Pandey",
+        "salary": 75,
+        "overseas": false
+      },
+      {
+        "name": "Prashant Solanki",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Ramandeep Singh",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Rinku Singh",
+        "salary": 1300,
+        "overseas": false
+      },
+      {
+        "name": "Rovman Powell",
+        "salary": 150,
+        "overseas": true
+      },
+      {
+        "name": "Sarthak Ranjan",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Saurabh Dubey",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Sunil Narine",
+        "salary": 1200,
+        "overseas": true
+      },
+      {
+        "name": "Tim Seifert",
+        "salary": 150,
+        "overseas": true
+      },
+      {
+        "name": "Vaibhav Arora",
+        "salary": 180,
+        "overseas": false
+      },
+      {
+        "name": "Varun Chakaravarthy",
+        "salary": 1200,
+        "overseas": false
+      }
+    ],
+    "purse": 4165,
+    "totalSpent": 8235,
+    "retentionDeduction": 600,
+    "playerCount": 17,
+    "overseasCount": 5
+  },
+  "LSG": {
+    "players": [
+      {
+        "name": "Abdul Samad",
+        "salary": 420,
+        "overseas": false
+      },
+      {
+        "name": "Aiden Markram",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Akash Singh",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Akshat Raghuwanshi",
+        "salary": 220,
+        "overseas": false
+      },
+      {
+        "name": "Arjun Tendulkar",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Arshin Kulkarni",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Ayush Badoni",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Digvesh Rathi",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Josh Inglis",
+        "salary": 860,
+        "overseas": true
+      },
+      {
+        "name": "Kuldeep Yadav (T)",
+        "salary": 1325,
+        "overseas": false
+      },
+      {
+        "name": "Mayank Yadav",
+        "salary": 1100,
+        "overseas": false
+      },
+      {
+        "name": "Mitchell Marsh",
+        "salary": 340,
+        "overseas": true
+      },
+      {
+        "name": "Mohsin Khan",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Mukul Choudhary",
+        "salary": 260,
+        "overseas": false
+      },
+      {
+        "name": "Nicholas Pooran",
+        "salary": 2100,
+        "overseas": true
+      },
+      {
+        "name": "Prince Yadav",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Sam Curran (T)",
+        "salary": 240,
+        "overseas": true
+      },
+      {
+        "name": "Shahbaz Ahmed",
+        "salary": 240,
+        "overseas": false
+      }
+    ],
+    "purse": 4745,
+    "totalSpent": 8255,
+    "retentionDeduction": 0,
+    "playerCount": 18,
+    "overseasCount": 5
+  },
+  "MI": {
+    "players": [
+      {
+        "name": "Arshdeep Singh (T)",
+        "salary": 1800,
+        "overseas": false
+      },
+      {
+        "name": "Ashwani Kumar",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Corbin Bosch",
+        "salary": 75,
+        "overseas": true
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "salary": 1800,
+        "overseas": false
+      },
+      {
+        "name": "Mitchell Santner",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Naman Dhir",
+        "salary": 525,
+        "overseas": false
+      },
+      {
+        "name": "Quinton de Kock",
+        "salary": 100,
+        "overseas": true
+      },
+      {
+        "name": "Raghu Sharma",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Raj Angad Bawa",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Rohit Sharma",
+        "salary": 1630,
+        "overseas": false
+      },
+      {
+        "name": "Ryan Rickelton",
+        "salary": 100,
+        "overseas": true
+      },
+      {
+        "name": "Shardul Thakur",
+        "salary": 200,
+        "overseas": false
+      },
+      {
+        "name": "Sherfane Rutherford",
+        "salary": 260,
+        "overseas": true
+      },
+      {
+        "name": "Suryakumar Yadav",
+        "salary": 1635,
+        "overseas": false
+      },
+      {
+        "name": "Tilak Varma",
+        "salary": 800,
+        "overseas": false
+      },
+      {
+        "name": "Will Jacks",
+        "salary": 525,
+        "overseas": true
+      }
+    ],
+    "purse": 3260,
+    "totalSpent": 9740,
+    "retentionDeduction": 0,
+    "playerCount": 16,
+    "overseasCount": 6
+  },
+  "PBKS": {
+    "players": [
+      {
+        "name": "Azmatullah Omarzai",
+        "salary": 240,
+        "overseas": true
+      },
+      {
+        "name": "Ben Dwarshuis",
+        "salary": 440,
+        "overseas": true
+      },
+      {
+        "name": "Cooper Connolly",
+        "salary": 300,
+        "overseas": true
+      },
+      {
+        "name": "Hardik Pandya (T)",
+        "salary": 1800,
+        "overseas": false
+      },
+      {
+        "name": "Harnoor Pannu",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Harpreet Brar",
+        "salary": 150,
+        "overseas": false
+      },
+      {
+        "name": "Marcus Stoinis",
+        "salary": 1100,
+        "overseas": true
+      },
+      {
+        "name": "Musheer Khan",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Prabhsimran Singh",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Priyansh Arya",
+        "salary": 380,
+        "overseas": false
+      },
+      {
+        "name": "Shashank Singh",
+        "salary": 550,
+        "overseas": false
+      },
+      {
+        "name": "Shreyas Iyer",
+        "salary": 2675,
+        "overseas": false
+      },
+      {
+        "name": "Suryansh Shedge",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Vishnu Vinod",
+        "salary": 95,
+        "overseas": false
+      },
+      {
+        "name": "Vyshak Vijaykumar",
+        "salary": 180,
+        "overseas": false
+      },
+      {
+        "name": "Xavier Bartlett",
+        "salary": 80,
+        "overseas": true
+      },
+      {
+        "name": "Yash Thakur",
+        "salary": 160,
+        "overseas": false
+      },
+      {
+        "name": "Yuzvendra Chahal",
+        "salary": 1800,
+        "overseas": false
+      }
+    ],
+    "purse": 2560,
+    "totalSpent": 11140,
+    "retentionDeduction": 0,
+    "playerCount": 18,
+    "overseasCount": 5
+  },
+  "RR": {
+    "players": [
+      {
+        "name": "Aman Rao Perala",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Brijesh Sharma",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Dasun Shanaka",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Dhruv Jurel",
+        "salary": 1400,
+        "overseas": false
+      },
+      {
+        "name": "Donovan Ferreira",
+        "salary": 100,
+        "overseas": true
+      },
+      {
+        "name": "Jofra Archer",
+        "salary": 1250,
+        "overseas": true
+      },
+      {
+        "name": "Lhuan-dre Pretorius",
+        "salary": 30,
+        "overseas": true
+      },
+      {
+        "name": "Manimaran Siddharth (T)",
+        "salary": 75,
+        "overseas": false
+      },
+      {
+        "name": "Mohammed Shami (T)",
+        "salary": 800,
+        "overseas": false
+      },
+      {
+        "name": "Nandre Burger",
+        "salary": 350,
+        "overseas": true
+      },
+      {
+        "name": "Ravi Bishnoi",
+        "salary": 720,
+        "overseas": false
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "salary": 1400,
+        "overseas": false
+      },
+      {
+        "name": "Riyan Parag",
+        "salary": 1400,
+        "overseas": false
+      },
+      {
+        "name": "Sandeep Sharma",
+        "salary": 400,
+        "overseas": false
+      },
+      {
+        "name": "Shubham Dubey",
+        "salary": 80,
+        "overseas": false
+      },
+      {
+        "name": "Sushant Mishra",
+        "salary": 90,
+        "overseas": false
+      },
+      {
+        "name": "Vaibhav Sooryavanshi",
+        "salary": 110,
+        "overseas": false
+      },
+      {
+        "name": "Yash Raj Punja",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Yashasvi Jaiswal",
+        "salary": 1800,
+        "overseas": false
+      }
+    ],
+    "purse": 2705,
+    "totalSpent": 10295,
+    "retentionDeduction": 0,
+    "playerCount": 19,
+    "overseasCount": 5
+  },
+  "RCB": {
+    "players": [
+      {
+        "name": "Abhinandan Singh",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Bhuvneshwar Kumar",
+        "salary": 1075,
+        "overseas": false
+      },
+      {
+        "name": "Devdutt Padikkal",
+        "salary": 200,
+        "overseas": false
+      },
+      {
+        "name": "Jacob Duffy",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Jitesh Sharma",
+        "salary": 1100,
+        "overseas": false
+      },
+      {
+        "name": "Jordan Cox",
+        "salary": 75,
+        "overseas": true
+      },
+      {
+        "name": "Josh Hazlewood",
+        "salary": 1250,
+        "overseas": true
+      },
+      {
+        "name": "Kanishk Chouhan",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Krunal Pandya",
+        "salary": 575,
+        "overseas": false
+      },
+      {
+        "name": "Nuwan Thushara",
+        "salary": 160,
+        "overseas": true
+      },
+      {
+        "name": "Phil Salt",
+        "salary": 1150,
+        "overseas": true
+      },
+      {
+        "name": "Rajat Patidar",
+        "salary": 1100,
+        "overseas": false
+      },
+      {
+        "name": "Rasikh Dar",
+        "salary": 600,
+        "overseas": false
+      },
+      {
+        "name": "Romario Shepherd",
+        "salary": 150,
+        "overseas": true
+      },
+      {
+        "name": "Suyash Sharma",
+        "salary": 260,
+        "overseas": false
+      },
+      {
+        "name": "Tim David",
+        "salary": 300,
+        "overseas": true
+      },
+      {
+        "name": "Venkatesh Iyer",
+        "salary": 700,
+        "overseas": false
+      },
+      {
+        "name": "Vicky Ostwal",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Virat Kohli",
+        "salary": 2100,
+        "overseas": false
+      },
+      {
+        "name": "Yash Dayal",
+        "salary": 500,
+        "overseas": false
+      }
+    ],
+    "purse": 1415,
+    "totalSpent": 11585,
+    "retentionDeduction": 0,
+    "playerCount": 20,
+    "overseasCount": 7
+  },
+  "SRH": {
+    "players": [
+      {
+        "name": "Abhishek Sharma",
+        "salary": 1400,
+        "overseas": false
+      },
+      {
+        "name": "Aniket Verma",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Brydon Carse",
+        "salary": 100,
+        "overseas": true
+      },
+      {
+        "name": "Eshan Malinga",
+        "salary": 120,
+        "overseas": true
+      },
+      {
+        "name": "Harsh Dubey",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Heinrich Klaasen",
+        "salary": 2300,
+        "overseas": true
+      },
+      {
+        "name": "Ishan Kishan",
+        "salary": 1125,
+        "overseas": false
+      },
+      {
+        "name": "Khaleel Ahmed (T)",
+        "salary": 480,
+        "overseas": false
+      },
+      {
+        "name": "Krains Fuletra",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Nathan Ellis (T)",
+        "salary": 200,
+        "overseas": true
+      },
+      {
+        "name": "Nitish Kumar Reddy",
+        "salary": 600,
+        "overseas": false
+      },
+      {
+        "name": "Pat Cummins",
+        "salary": 1800,
+        "overseas": true
+      },
+      {
+        "name": "Praful Hinge",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Sakib Hussain",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Salil Arora",
+        "salary": 150,
+        "overseas": false
+      },
+      {
+        "name": "Shivang Kumar",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "Smaran Ravichandran",
+        "salary": 30,
+        "overseas": false
+      },
+      {
+        "name": "T. Natarajan (T)",
+        "salary": 500,
+        "overseas": false
+      }
+    ],
+    "purse": 4015,
+    "totalSpent": 8985,
+    "retentionDeduction": 0,
+    "playerCount": 18,
+    "overseasCount": 5
+  }
+}
